@@ -35,4 +35,4 @@ Total Count: `"Asset__AssetName_:BadCount"+"Asset__AssetName_:GoodCount"`
 Ideal Run Rate: `"Asset__AssetName_:idealRunRate"`
 
 ## Restarting the simulation
-You are now ready to use the simulation. Quit the running Java project, then restart it. You should now see metrics and alerts being triggered in the differnt Thingworx Manufacturer Apps consoles.
+You are now ready to use the simulation. Restart the Java project. You should now see metrics and alerts being triggered in the different Thingworx Manufacturer Apps consoles, as well as a simple GUI to update the production rate of every asset and check some parameters.
