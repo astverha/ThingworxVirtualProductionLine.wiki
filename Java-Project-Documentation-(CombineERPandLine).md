@@ -1,3 +1,7 @@
+# Folder Structure
+* CombineERPandLine
+  + Source
+
 # Application package
 ## RunApplication
 This class contains the main method.
