@@ -82,3 +82,45 @@ Instances of this class are created by ReadXML to locally track the properties o
 * `public void setValue()`
 
 ## StatusEnum
+This enum represents the status of an asset in Thingworx Manufacturing Apps (0 to 5).
+
+`NOT_CONFIGURED`  
+`WARNING`  
+`RUNNING`  
+`PLANNED_DOWNTIME`  
+`UNPLANNED_DOWNTIME`  
+`UNAVAILABLE`  
+
+## TypeEnum
+This enum represents the type of an AssetThing (0 or 1).
+
+`LINE`  
+`ASSET`  
+
+# Gui package
+## GUIAgent
+This class is the GUI equivalent of the ConfigurationAgent. Keeps GUI seperate from application.
+
+**Instance Variables**  
+`private final ConfigurationAgent agent;`  
+`private AssetThing selectedAsset;`  
+`private Line selectedLine;`  
+`private List<AssetThing> assets;`  
+
+**Methods**  
+* `public GUIAgent(ConfigurationAgent agent)` - Constructor.
+* `public List<AssetThing> getAllThings`
+* `public void setSelectedAsset(AssetThing asset)` - Sets the selected Asset, the asset that is currently being viewed in the GUI.
+* `public AssetThing getSelectedAsset()` - Sets the selected Asset.
+* `public AssetThing getAssetThingByName(String name)`
+* `public void setProductionRate(int rate)` - Updates the production rate of the selected asset.
+* `public void breakMachine()` - Puts the selected asset in UNPLANNED DOWNTIME.
+* `public void performMaintenance()` - Puts the selected asset in PLANNED DOWNTIME.
+* `public void restartMachine()` - Puts the selected asset in RUNNING.
+* `public void togglePause()` - Pauses/unpauses thread execution.
+* `public List<Line> getLines()`
+* `public void setSelectedLine(String name)` - Sets the selected Line.
+* `public List<AssetThing> getAssetThingsFromLine()` - Gets all AssetThings related to the selected Line.
+
+## VirtualProductLine
+This class extends the javax.swing.JFrame class and contains all logic for the GUI, using the GUIAgent. This class was for the most part generated automatically.
