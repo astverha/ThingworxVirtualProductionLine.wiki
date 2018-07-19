@@ -8,8 +8,7 @@
     * utils
   * Other Sources
     * src/main/resources
-    * <default package>
-      - configurationfile.xml
+    * <default package> (this package contains the XML configuration file)
 
 
 # Application package
