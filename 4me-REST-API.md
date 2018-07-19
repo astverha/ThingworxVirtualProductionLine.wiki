@@ -13,8 +13,8 @@
 ![Postman setup screenshot](https://github.com/ddvlanck/ThingworxVirtualProductionLine/blob/master/documentation/postmanSetupScreenshot.png)
 
 ## Requests
-### Get All Requests
-`GET /v1/requests` - Get all requests.
+### Get Requests
+`GET /v1/requests` - Get all requests.  
 `GET /v1/requests/open` - Get all open requests (status != completed).
 
 ### Get Specific Request
@@ -34,3 +34,8 @@
     "member": "1637296"
 }
 ```
+
+## Configuration Items
+### Get Configuration Items
+`GET /v1/cis` - Get all Configuration Items.  
+`GET /v1/requests/:id/cis` - Get all Configuration Items linked to a specific request.
