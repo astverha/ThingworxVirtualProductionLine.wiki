@@ -13,7 +13,8 @@ Run the project, keep it running for the next steps.
 Using Thingworx Composer, make sure all assets of your line implement the SimulationThingShape thing shape. Then bind all the properties to their correct remote counterparts. Pay attention you bind GoodCount (remote) to GoodCount (Thingworx) and BadCount to BadCount, mind the casing!
 
 ### Thingworx Composer - Override the checkIfCanProduce service
-Using Thingworx Composer, override the "checkIfCanProduce" service of the SimulationThingShape thing shape for every asset. In this service, use Javascript to code the logic of producing. Examples can be found in the documentation > checkIfCanProduce folder.
+Using Thingworx Composer, override the "checkIfCanProduce" service of the SimulationThingShape thing shape for every asset. In this service, use Javascript to code the logic of producing. Examples can be found in the documentation > checkIfCanProduce folder. 
+Note: "amount" is the input parameter of the checkIfCanProduce service. It contains an integer representing the amount items that the simulation wants to produce. This integer is calculated in the Java program based on the production rate and the simulation speed.
 
 ### Thingworx Composer - Create the subscription on GoodCount DataChange
 Using Thingworx Composer, create a subscription on the DataChange of the GoodCount property. Use Javascript to code the logic of updating the stock and the BufferQuantity of the NextAsset. Examples can be found in the documentation > GoodCountSubscription folder.
