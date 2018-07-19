@@ -1,4 +1,5 @@
 # 4me documentation
+Before stating several endpoints we used a lot, let's refer to the 4me developer documentation. It's very thorough and easy to use.
 [4me developer documentation](https://developer.4me.com/)
 
 # Postman
@@ -15,10 +16,9 @@
 ## Requests
 ### Get Requests
 `GET /v1/requests` - Get all requests.  
-`GET /v1/requests/open` - Get all open requests (status != completed).
-
-### Get Specific Request
-`GET /v1/requests/:id` - Get the request with id ':id'.
+`GET /v1/requests/open` - Get all open requests (status != completed).  
+`GET /v1/requests/:id` - Get the request with id ':id'.  
+`GET /v1/requests/:id/cis` - Get all Configuration Items linked to a specific request.  
 
 ### Post Request
 `POST /v1/requests` - Post a request with a JSON body. See example below (only required fields, visit 4me documentation for all fields).
@@ -38,4 +38,8 @@
 ## Configuration Items
 ### Get Configuration Items
 `GET /v1/cis` - Get all Configuration Items.  
-`GET /v1/requests/:id/cis` - Get all Configuration Items linked to a specific request.
+`GET /v1/cis/:id/requests/open` - Get all open requests linked to a specific Configuration Item.
+
+## Products
+`GET /v1/products` - Get all Products.  
+`GET /v1/products/:id/cis` - Get all Configuration items for a specific Product.
