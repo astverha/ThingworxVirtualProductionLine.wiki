@@ -1,6 +1,16 @@
-# Folder Structure
+# Project Structure
 * CombineERPandLine
-  * Source
+  * Source Packages
+    * application
+    * client
+    * configuration
+    * gui
+    * utils
+  * Other Sources
+    * src/main/resources
+    * <default package>
+      * configurationfile.xml
+
 
 # Application package
 ## RunApplication
