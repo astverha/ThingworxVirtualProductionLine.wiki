@@ -1,6 +1,6 @@
 # Folder Structure
 * CombineERPandLine
-  + Source
++ Source
 
 # Application package
 ## RunApplication
