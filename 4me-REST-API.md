@@ -23,7 +23,8 @@
 ### Post Request
 `POST /v1/requests` - Post a request with a JSON body. See example below (only required fields, visit 4me documentation for all fields).
 
-`{
+```JSON
+{
     "category": "compliment",
     "created_by": "1637296",
     "requested_by": "1637296",
@@ -31,4 +32,5 @@
     "subject": "Testing creation",
     "team": "9677",
     "member": "1637296"
-}`
+}
+```
