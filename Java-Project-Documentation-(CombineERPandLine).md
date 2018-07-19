@@ -9,7 +9,7 @@
   * Other Sources
     * src/main/resources
     * <default package>
-        * configurationfile.xml
+      - configurationfile.xml
 
 
 # Application package
