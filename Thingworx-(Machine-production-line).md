@@ -6,7 +6,7 @@
 * Asset_Folder
 * Asset_Polishing
 
-Each asset has its own "Temperature" property and implements the "SimulationThingShape" (see below). Very important is that each asset has 2 subscriptions:
+Each asset has its own "Temperature" property and implements the "SimulationThingShape" (see below). Very important is that each asset has subscriptions on DataChanges of:
 
 * **GoodCount** : this means that the asset has produced its product, so in this subscription the input stocks are decreased. In a production line the product(s) are added to the buffer of 'NextAsset' (see below). If the asset is the end of the production line or the only machine in it, the 'finished product' is added to the ERP.
 * **pushedStatus** : this subscription listens to the pushedStatus of the asset. Whenever the status of an asset changes this subscription is triggered. Only when the pushedStatus is equal to 4, which means _'Unplanned downtime'_ , a ticket in 4me is created.
