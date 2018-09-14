@@ -37,8 +37,8 @@ This Thing has multiple services needed to create, read, update and delete infor
 This shape has 6 properties:
 
 1. **BufferQuantity** (int) : amount of products in the buffer of an asset
-2. **GoodCount** (int) : how much _good _products were produced
-3. **BadCount** (int) : how much _bad _products were produced
+2. **GoodCount** (int) : how many good products were produced
+3. **BadCount** (int) : how many bad products were produced
 4. **pushedStatus** (int) : status of the asset (replaces Thingworx property _status_)
 5. **NextAsset** (ThingName) : name of next asset in production line
 6. **IdealRunRate** (int) : maximum run rate of producing for an asset
